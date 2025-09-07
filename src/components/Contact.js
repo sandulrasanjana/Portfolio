@@ -17,7 +17,7 @@ const Contact = () => {
               <Mail size={24} />
               <span className="hidden sm:inline">Email</span>
             </a>
-            <a href="https://linkedin.com/in/sandulrasanjana" className="flex items-center space-x-2 text-purple-400 hover:text-purple-300 transition-colors">
+            <a href="https://www.linkedin.com/in/sandul-rasanjana-818907316/" className="flex items-center space-x-2 text-purple-400 hover:text-purple-300 transition-colors">
               <Linkedin size={24} />
               <span className="hidden sm:inline">LinkedIn</span>
             </a>
@@ -27,7 +27,7 @@ const Contact = () => {
             </a>
           </div>
           <a 
-            href="mailto:sandul@example.com" 
+            href="mailto:sandulrasanjana@gmail.com" 
             className="inline-block bg-gradient-to-r from-cyan-400 to-purple-400 text-white px-8 py-3 rounded-lg font-semibold hover:from-cyan-500 hover:to-purple-500 transition-all duration-300 transform hover:scale-105"
           >
             Let's Work Together
